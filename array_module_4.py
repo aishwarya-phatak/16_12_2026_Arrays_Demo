@@ -46,10 +46,7 @@ print(np.logical_or(False, False))
 # 2 < 10  -->True
 # 3 < 10  -->True
 
-# both point to same object of array [1,2,3]
-# arr_x = arr_y   #this is not an array copy  -- array aliasing
-# print(arr_x)
-# print(arr_y)
+
 
 #array with where statement
 arr_a = np.array([1,2,3,4,5],dtype=int)
