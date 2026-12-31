@@ -49,8 +49,10 @@ print(arr_5.shape)
 
 arr_7 = np.array([[1,1],[34,34],[56,21]],dtype=int)
 print("Shape is : ",arr_7.shape)
+
 #size --> gives total number of array elements
 print("Size of array is :",arr_7.size)
+
 #itemsize --> gives array size in bytes
 print("item size is : ",arr_7.itemsize)
 
@@ -77,3 +79,4 @@ print(arr_i[0:1])         #this will give 1st row that is 0th row
 print(arr_i[0:2])         #this will give 0th and 1st both the rows
 
 print(arr_i[0:2,1:2])
+
